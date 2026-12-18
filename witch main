@@ -1,0 +1,27 @@
+[33m5c5e005[m first commit
+[33mcf0d055[m checkpoint1 personD
+[33m5b794fe[m Merge pull request #1 from the-sohum/chckpoint1-pD
+[33m18eb120[m feat(core): complete Person B checkpoint 1 core modules and config
+[33me6bcf5e[m Add Person B users and whatsapp models and schemas
+[33mb20d266[m change in code of user/model and schema whatsapp/model and schema and new file service is written
+[33m696ee6b[m Updating all core files and user and whatsapp model and schema and adding service and router in user
+[33m365af37[m feat(db): expose postgres port 5432, add async Alembic migrations and pytest fixtures
+[33mf0ea339[m Merge pull request #2 from nipundeept/feat/person-d-infra-ingestion
+[33m864d0e8[m feat(schema): implement Person A & C models, schemas, and Alembic migration 0002
+[33m7a3ae8e[m feat(domain-a): implement advisory rules, satellite EO spatial queries, and voice RAG services/routers
+[33m6de5d9a[m feat(domain-c): implement safe harbor routing, trip/SOS lifecycle, and alert dispatch services/routers
+[33m14a962b[m feat(platform): implement ingestion connectors, scheduler jobs, admin API, scripts, OpenAPI spec, and 22-test suite
+[33m7063e7e[m Merge pull request #3 from nipundeept/feat/person-d-infra-ingestion
+[33mb298352[m whatsapp feature
+[33m770397a[m[33m ([m[1;31morigin/person-a-ai-eo[m[33m)[m person-A checkpoint3 done
+[33m9b4c306[m Merge pull request #4 from the-sohum/person-a-ai-eo
+[33mef2b040[m[33m ([m[1;31morigin/backend[m[33m)[m complete backend
+[33m57c2334[m Merge pull request #5 from the-sohum/backend
+[33mb876983[m Added frontend
+[33m9168e81[m Merge pull request #6 from nipundeept/feat/person-d-infra-ingestion
+[33mfb27cb6[m ran tests and added .env
+[33m43dfcc0[m Merge pull request #7 from the-sohum/backend
+[33m90fdbfb[m latest changes
+[33m1be65a7[m Merge pull request #8 from nipundeept/feat/person-d-infra-ingestion
+[33m164d80e[m Initial commit: Matsya coastal safety platform
+[33mca6e44f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;32mbackup-main-before-matsya-sync[m[33m)[m chore: untrack node_modules and update .gitignore
